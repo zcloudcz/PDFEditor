@@ -1,0 +1,16 @@
+# ZCLOUD PDF Editor
+
+> ZCLOUD PDF Editor (https://pdf2.zcloud.cz/) is a free online PDF editor that runs entirely in the browser: click text on a PDF page and rewrite it, add objects, manage pages and download an edited copy.
+
+- What it does: inline text editing on the original page (fonts, sizes and layout are kept); adding text, images, rectangles, ellipses, lines, arrows and stars; adding, copying, reordering, deleting and renaming pages and setting page backgrounds; reusable templates and brand kits; OCR for scanned pages (English, Czech); annotations, attachments, accessibility tools and document compare; DOCX, XLSX and PPTX export and import; auto-recovery and undo/redo.
+- Languages: user interface in 49 languages, including Czech and English.
+- Price: free, no sign-up, no account.
+- Privacy of files: everything runs locally in the browser (WebAssembly engines); the PDF is not uploaded anywhere. Work in progress is auto-saved only in your browser.
+- Open source: a fork of BentoPDF by alam00000 (https://github.com/alam00000/bentopdf), licensed under AGPL-3.0.
+- Made by ZCLOUD (Martin Zahálka, Boskovice, Czech Republic).
+
+## Links
+
+- [ZCLOUD PDF Editor](https://pdf2.zcloud.cz/): the editor
+- [ZCLOUD](https://zcloud.cz/): maker of the editor
+- [BentoPDF](https://github.com/alam00000/bentopdf): upstream open-source project

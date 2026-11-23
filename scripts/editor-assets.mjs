@@ -24,6 +24,10 @@ export function editorAssets(root) {
       'licenses/LICENSE_LIBERATION',
       'public/pdfjs-viewer/standard_fonts/LICENSE_LIBERATION',
     ],
+    // Site-root files for crawlers and AI engines (GEO/SEO), see README.
+    ['robots.txt', 'editor-site/robots.txt'],
+    ['sitemap.xml', 'editor-site/sitemap.xml'],
+    ['llms.txt', 'editor-site/llms.txt'],
     ['licenses/BentoPDF-LICENSE', 'LICENSE'],
     ['licenses/native-LICENSE', 'bentopdf-pdfium-viewer/LICENSE'],
     ['licenses/native-NOTICE', 'bentopdf-pdfium-viewer/NOTICE'],

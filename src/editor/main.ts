@@ -6,7 +6,7 @@ import { loadFallbackFonts } from '../js/utils/font-loader';
 import markup from './editor-markup.html?raw';
 import '../css/edit-pdf-text.css';
 import './shell.css';
-import { PRODUCT_NAME } from './brand';
+import { PAGE_TITLE, PRODUCT_NAME } from './brand';
 import { setupDocumentControls, type DocumentLaunchOptions } from './document-controls';
 import { prepareDocument, replaceDocumentSafely } from '../editor-safety/open-document';
 import { setupStudio } from './studio/host';
@@ -25,7 +25,7 @@ import { setupConversionTools } from './conversion/conversion-panel';
 import { setupDataTools } from './data/data-tools';
 import { exportPdf } from './studio/exports';
 
-document.title = PRODUCT_NAME;
+document.title = PAGE_TITLE;
 const root = document.getElementById('editor-root')!;
 root.innerHTML = `
   <header class="product-header"><strong id="product-name"></strong><span><span data-ui-text="Lokální náhled">Lokální náhled </span><a href="https://github.com/alam00000/bentopdf/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><span data-ui-text="Licence">Licence</span></a></span></header>

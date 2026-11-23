@@ -3,11 +3,99 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex,nofollow" />
-    <title>PDF editor</title>
+    <title>ZCLOUD PDF Editor | úprava textu v PDF online přímo v prohlížeči</title>
+    <meta name="description" content="Upravte text v PDF přímo na stránce, přidejte obrázky a tvary, spravujte stránky a stáhněte novou kopii. Zdarma, bez registrace, soubor zůstává v prohlížeči." />
+    <link rel="canonical" href="https://pdf2.zcloud.cz/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pdf2.zcloud.cz/" />
+    <meta property="og:title" content="ZCLOUD PDF Editor | úprava textu v PDF online přímo v prohlížeči" />
+    <meta property="og:description" content="Upravte text v PDF přímo na stránce, přidejte obrázky a tvary, spravujte stránky a stáhněte novou kopii. Zdarma, bez registrace, soubor zůstává v prohlížeči." />
+    <meta property="og:locale" content="cs_CZ" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "ZCLOUD PDF Editor",
+  "url": "https://pdf2.zcloud.cz/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "browserRequirements": "Requires JavaScript, WebAssembly and a modern web browser.",
+  "description": "Online PDF editor that runs in the browser: click text on the page and rewrite it while keeping fonts and layout, add text, images and shapes, add, copy, reorder and delete pages, run OCR on scanned pages (English, Czech), and export or import DOCX, XLSX and PPTX. The PDF never leaves your computer.",
+  "inLanguage": [
+    "en",
+    "cs",
+    "sk",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "pl",
+    "nl",
+    "da",
+    "sv",
+    "nb",
+    "fi",
+    "is",
+    "et",
+    "lv",
+    "lt",
+    "hu",
+    "ro",
+    "bg",
+    "el",
+    "hr",
+    "sl",
+    "sr",
+    "bs",
+    "mk",
+    "sq",
+    "uk",
+    "ru",
+    "be",
+    "ga",
+    "mt",
+    "ca",
+    "eu",
+    "gl",
+    "cy",
+    "lb",
+    "tr",
+    "ar",
+    "ur",
+    "hi",
+    "bn",
+    "zh",
+    "zh-TW",
+    "ja",
+    "ko",
+    "id",
+    "vi"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CZK"
+  },
+  "isBasedOn": "https://github.com/alam00000/bentopdf",
+  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "ZCLOUD",
+    "url": "https://zcloud.cz/"
+  }
+}
+    </script>
   </head>
   <body>
-    <div id="editor-root"></div>
+    <div id="editor-root">
+      <!-- Static text for crawlers and no-JS visitors; src/editor/main.ts replaces it on mount. -->
+      <h1>ZCLOUD PDF Editor: úprava PDF přímo v prohlížeči</h1>
+      <p>Otevřete PDF, klikněte na text a upravte ho přímo na stránce, písmo a rozvržení zůstanou zachované. Přidáte text, obrázky a tvary, stránky můžete přidávat, kopírovat, řadit a mazat, naskenované stránky převést přes OCR a výsledek stáhnout jako novou kopii.</p>
+      <p>Vše běží lokálně ve vašem prohlížeči, soubor se nikam nenahrává. Editor je zdarma, bez registrace a je založený na otevřeném projektu BentoPDF (AGPL-3.0).</p>
+      <noscript><p>Editor potřebuje JavaScript a WebAssembly.</p></noscript>
+    </div>
     <script type="module" src="/src/editor/main.ts"></script>
   </body>
 </html>
